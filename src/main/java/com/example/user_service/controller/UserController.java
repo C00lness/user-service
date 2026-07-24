@@ -18,6 +18,7 @@ public class UserController {
     public UserController() {
         users.put(1L, new User(1L, "Alice"));
         users.put(2L, new User(2L, "Bob"));
+        users.put(3L, new User(3L, "Ermek"));
     }
 
     @GetMapping("/{id}")
